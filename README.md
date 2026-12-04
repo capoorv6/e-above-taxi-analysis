@@ -3,7 +3,7 @@
 Phase 1 (exploratory analysis) for the Data Science for Business module at Hochschule Furtwangen University, guided by Prof. Holger Ziekow.
 Presented by Apoorv Chaturvedi and Rupan Dutta, 7 December 2026.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](COLAB_LINK)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/capoorv6/e-above-taxi-analysis/blob/main/E-above_analysis.ipynb)
 
 ## What is here
 
